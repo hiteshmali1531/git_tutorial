@@ -1,10 +1,4 @@
 import os 
-
+# we are using 
 print(os.listdir( ))
-print(os.get_blocking( ))
-
-
-
-
-
-print(os.chdir('/home/user'))
+print(os.getcwd())
